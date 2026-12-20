@@ -2,7 +2,7 @@
   "_comment": "Featured repos, in README order. Star/fork/language come live from the API on every run; the description here overrides the repo's GitHub description. Setting a real description on GitHub too is worth doing - it helps anyone browsing your repo list.",
   "projects": [
     {
-      "repo": "naveenkumarvaradha.github.io",
+      "repo": "portfolio",
       "description": "Personal portfolio site - ERP techno-functional consultant background (Datatex/WFX for apparel & textile supply chain) bridging into software engineering."
     }
   ]
