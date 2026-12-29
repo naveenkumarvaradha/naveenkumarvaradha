@@ -149,11 +149,10 @@ Spring Boot on the server, React and TypeScript on the client.
 |---|---|
 | **ShipDesk** — courier booking & delivery-challan tracking; source private, deployed and run internally | `Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Redis` |
 | **NaVault** — offline Android password/document vault; source private | `Rust` `Java` `Android` `AES-256-GCM` `SQLite` |
-| **PDFEditor** — Adobe-Acrobat-level PDF editor with in-place text editing, annotations, e-signatures; source private | `Java` `Spring Boot` `PDFBox` `React` `TypeScript` |
 
 </sub>
 
-<!-- ShipDesk, NaVault and PDFEditor have no generated card above: cards.py
+<!-- ShipDesk and NaVault have no generated card above: cards.py
      pulls repos from GET /users/{user}/repos, which the GitHub API only ever
      returns PUBLIC repos through, token or not. A private repo can't get a
      real card from that pipeline, hence the plain table rows instead of
